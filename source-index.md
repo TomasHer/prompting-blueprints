@@ -52,7 +52,7 @@ Reverse map of every entry in [`external-sources.md`](external-sources.md) to th
 - [arXiv 2602.11988 — Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents?](https://arxiv.org/abs/2602.11988)
   - cited in: `02-ai-agents/03-context-and-memory/agent-context-window-performance.md`, `02-ai-agents/03-context-and-memory/agents-md-claude-code-tutorial.md`, `05-tools/claude-md-design-tutorial.md`
 - [arXiv 2610.14224 — Harness²: Recursive Agent Harnessing for an Open World](https://arxiv.org/abs/2610.14224)
-  - _not cited in any content file_
+  - cited in: `07-use-cases-and-research/copilot-harness-improvement-loop.md`
 - [Albertina Bekhti – Vibe Research Instead of Deep Research? AI Agents and the Future of Scientific Discovery](https://medium.com/@abertina/vibe-research-instead-of-deep-research-ai-agents-and-the-future-of-scientific-discovery-4d561248f3e2)
   - cited in: `07-use-cases-and-research/vibe-research.md`
 - [Anthropic – Building agents with the Claude Agent SDK](https://www.anthropic.com/engineering/building-agents-with-the-claude-agent-sdk)
@@ -338,7 +338,7 @@ Reverse map of every entry in [`external-sources.md`](external-sources.md) to th
 - [Google One Help – Check AI Premium credits](https://support.google.com/googleone/answer/16287445?visit_id=638968334505579471-862084453&p=g1_ai_credit_menu&rd=1#g1_ai_credit_menu)
   - cited in: `06-models-and-evaluations/google-veo-3-1-video-tutorial.md`
 - [Google Research – Harness²: Recursive Agent Harnessing for an Open World (GitHub)](https://github.com/google-research/harness2)
-  - _not cited in any content file_
+  - cited in: `07-use-cases-and-research/copilot-backlog-agent-blueprint.md`, `07-use-cases-and-research/copilot-harness-improvement-loop.md`
 - [Google Workspace – Gemini](https://workspace.google.com/products/gemini/)
   - cited in: `05-tools/ai-tool-chaining-oct-2025.md`
 - [Google – ADK Python repository (.git)](https://github.com/google/adk-python.git)
@@ -430,13 +430,19 @@ Reverse map of every entry in [`external-sources.md`](external-sources.md) to th
 - [Microsoft – Autogen Studio user guide](https://microsoft.github.io/autogen/dev//user-guide/autogenstudio-user-guide/index.html)
   - cited in: `02-ai-agents/01-foundations/ai-agents-overview.md`
 - [Microsoft – Azure DevOps MCP Server (GitHub)](https://github.com/microsoft/azure-devops-mcp)
-  - _not cited in any content file_
+  - cited in: `07-use-cases-and-research/copilot-backlog-agent-blueprint.md`
 - [Microsoft – Azure DevOps MCP Server toolset (GitHub)](https://github.com/microsoft/azure-devops-mcp/blob/main/docs/TOOLSET.md)
-  - _not cited in any content file_
+  - cited in: `07-use-cases-and-research/copilot-backlog-agent-blueprint.md`
 - [Microsoft Foundry – Introducing Microsoft Agent Framework](https://devblogs.microsoft.com/foundry/introducing-microsoft-agent-framework-the-open-source-engine-for-agentic-ai-apps/)
   - cited in: `05-tools/microsoft-agent-framework.md`
+- [Microsoft – Microsoft-Decision-1 announcement](https://commandline.microsoft.com/microsoft-decision-1-model-foundry/)
+  - cited in: `06-models-and-evaluations/microsoft-decision-1-tutorial.md`
+- [Microsoft Foundry – Microsoft-Decision-1 model page](https://ai.azure.com/catalog/models/Microsoft-Decision-1)
+  - cited in: `06-models-and-evaluations/microsoft-decision-1-tutorial.md`
 - [Microsoft Tech Community – CI/CD for AI Agents on Microsoft Foundry](https://techcommunity.microsoft.com/blog/educatordeveloperblog/cicd-for-ai-agents-on-microsoft-foundry/4522218)
   - cited in: `02-ai-agents/05-production/cicd-ai-agents-microsoft-foundry.md`
+- [Microsoft Tech Community – Not every decision needs an LLM: Getting started with Microsoft-Decision-1](https://techcommunity.microsoft.com/blog/educatordeveloperblog/not-every-decision-needs-an-llm-getting-started-with-microsoft-decision-1/4563468)
+  - cited in: `06-models-and-evaluations/microsoft-decision-1-tutorial.md`
 - [GitHub – leestott/foundry-cicd reference pipelines](https://github.com/leestott/foundry-cicd)
   - cited in: `02-ai-agents/05-production/cicd-ai-agents-microsoft-foundry.md`
 - [Microsoft Inside Track – How our employees are extending enterprise AI with custom retrieval agents](https://www.microsoft.com/insidetrack/blog/how-our-employees-are-extending-enterprise-ai-with-custom-retrieval-agents/)
@@ -553,6 +559,8 @@ Reverse map of every entry in [`external-sources.md`](external-sources.md) to th
   - cited in: `06-models-and-evaluations/gpt-6-astra-skills-and-prompts.md`
 - [OpenAI Platform – GPT-5 Prompt Optimizer](https://platform.openai.com/chat/edit?optimize=true)
   - cited in: `05-tools/openai-gpt-5-prompt-optimizer.md`
+- [OpenRouter – microsoft/microsoft-decision-1](https://openrouter.ai/microsoft/microsoft-decision-1)
+  - cited in: `06-models-and-evaluations/microsoft-decision-1-tutorial.md`
 - [OpenWorker – Andrew Ng's open-source local-first AI coworker (GitHub, andrewyng/openworker)](https://github.com/andrewyng/openworker)
   - cited in: `05-tools/openworker-security-tutorial.md`
 - [OpenWorker – official site](https://openworker.com)
@@ -652,13 +660,13 @@ Reverse map of every entry in [`external-sources.md`](external-sources.md) to th
 - [Vom Brocke et al. – How to Identify Promising AI Use Cases](https://www.alexandria.unisg.ch/server/api/core/bitstreams/35316f07-8d0b-47dc-bbf0-36753ca834b3/content)
   - cited in: `07-use-cases-and-research/ai-use-case-identification.md`
 - [VS Code – Agent hooks](https://code.visualstudio.com/docs/agent-customization/hooks)
-  - _not cited in any content file_
+  - cited in: `07-use-cases-and-research/copilot-backlog-agent-blueprint.md`
 - [VS Code – Agent skills](https://code.visualstudio.com/docs/agent-customization/agent-skills)
-  - _not cited in any content file_
+  - cited in: `07-use-cases-and-research/copilot-backlog-agent-blueprint.md`
 - [VS Code – Custom agents](https://code.visualstudio.com/docs/agent-customization/custom-agents)
-  - _not cited in any content file_
+  - cited in: `07-use-cases-and-research/copilot-backlog-agent-blueprint.md`, `07-use-cases-and-research/copilot-harness-improvement-loop.md`
 - [VS Code – Custom instructions](https://code.visualstudio.com/docs/agent-customization/custom-instructions)
-  - _not cited in any content file_
+  - cited in: `07-use-cases-and-research/copilot-backlog-agent-blueprint.md`
 - [Wei et al. – Chain-of-thought prompting elicits reasoning in large language models](https://arxiv.org/abs/2201.11903)
   - cited in: `02-ai-agents/01-foundations/ai-agents-overview.md`
 - [X - Boris Cherny](https://x.com/bcherny)
