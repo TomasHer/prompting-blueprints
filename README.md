@@ -20,6 +20,7 @@ Your guide to the Agentic AI evolution. **Prompting Blueprints** offers a curate
 The ten most recent pages — newly added, plus in-place updates to living pages such as the program committee overview (auto-generated from git history — do not edit by hand):
 
 <!-- RECENT_ADDITIONS:START -->
+- **2026-12-02** · [Microsoft-Decision-1: Decision Models, Decision Matrices, and Confidence Scores](./06-models-and-evaluations/microsoft-decision-1-tutorial.md)
 - **2026-10-20** · [Harness Improvement Loop for Copilot Agents](./07-use-cases-and-research/copilot-harness-improvement-loop.md)
 - **2026-10-20** · [Copilot Backlog Agent Blueprint (Azure DevOps MCP)](./07-use-cases-and-research/copilot-backlog-agent-blueprint.md)
 - **2026-10-15** · [Mapping the AI-Native SDLC to DX (Core 4 + AI Measurement)](./04-guides/ai-sdlc-dx-mapping.md)
@@ -29,7 +30,6 @@ The ten most recent pages — newly added, plus in-place updates to living pages
 - **2026-09-27** · [Opilot + DGX Spark: Local LLMs in VS Code Copilot Chat](./05-tools/opilot-dgx-spark-vscode-tutorial.md)
 - **2026-09-14** · [GPT-6 Astra: Rethinking Skills, AGENTS.md, and Task Prompts](./06-models-and-evaluations/gpt-6-astra-skills-and-prompts.md)
 - **2026-09-02** · [Conference Venues 2027 — Where the Relevant Events Land](./09-conferences/venues-2027.md)
-- **2026-08-30** · [AI-Supported SDLC — Overview and Reading Path](./04-guides/ai-sdlc-overview.md)
 <!-- RECENT_ADDITIONS:END -->
 
 ---
