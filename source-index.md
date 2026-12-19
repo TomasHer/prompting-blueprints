@@ -349,6 +349,8 @@ Reverse map of every entry in [`external-sources.md`](external-sources.md) to th
   - cited in: `04-guides/llm-lifecycle-monitoring.md`
 - [GPT-Lab – Effective Prompts for Reasoning LLMs](https://gpt-lab.eu/effective-prompts-for-reasoning-llms/)
   - cited in: `03-prompts-and-patterns/researchers-prompting-blueprints.md`, `03-prompts-and-patterns/writers-prompting-blueprints.md`, `05-tools/microsoft-copilot-researcher-agent.md`, `09-conferences/gaise-2026.md`
+- [Harness² – project website](https://harness2.github.io)
+  - _not cited in any content file_
 - [Hermes Agent (Nous Research)](https://hermes-agent.nousresearch.com)
   - cited in: `05-tools/hermes-agent-tutorial.md`, `05-tools/hermes-daily-assistant-setup.md`
 - [Hugging Face – home](https://huggingface.co/)
