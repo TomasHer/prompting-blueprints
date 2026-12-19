@@ -189,6 +189,7 @@
 - [GPT-Lab – Effective Prompts for Reasoning LLMs](https://gpt-lab.eu/effective-prompts-for-reasoning-llms/)
 
 ### H
+- [Harness² – project website](https://harness2.github.io)
 - [Hermes Agent (Nous Research)](https://hermes-agent.nousresearch.com)
 - [Hugging Face – home](https://huggingface.co/)
 - [Hugging Face – HF Skills: training a fine-tuning agent with Claude Code](https://huggingface.co/blog/hf-skills-training)
